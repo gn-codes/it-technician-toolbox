@@ -1,0 +1,4 @@
+#!/bin/bash
+svc="$2"
+if [ "$svc" = "Dnscache" ] && [ -n "$MOCK_DNS_STOPPED" ]; then state='1  STOPPED'; else state='4  RUNNING'; fi
+printf 'SERVICE_NAME: %s\r\n        TYPE               : 20  WIN32_SHARE_PROCESS\r\n        STATE              : %s\r\n' "$svc" "$state"

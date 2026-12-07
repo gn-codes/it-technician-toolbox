@@ -1,0 +1,6 @@
+#!/bin/bash
+# mock: cmd.exe /c ver  and  cmd.exe /c chcp
+case "$*" in
+  *chcp*) printf 'Active code page: 437\r\n';;
+  *) printf '\r\nMicrosoft Windows [Version 10.0.22631.4460]\r\n';;
+esac
