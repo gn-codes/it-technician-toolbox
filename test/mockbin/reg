@@ -1,0 +1,2 @@
+#!/bin/bash
+printf '\r\nHKEY_LOCAL_MACHINE\\HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0\r\n    ProcessorNameString    REG_SZ    Intel(R) Core(TM) i5-1135G7 @ 2.40GHz\r\n\r\n'

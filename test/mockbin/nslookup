@@ -1,0 +1,7 @@
+#!/bin/bash
+# Mock of Windows nslookup
+host="$1"
+if [ "$host" = "bad.invalid" ]; then
+  printf 'Server:  UnKnown\r\nAddress:  192.168.1.1\r\n\r\n*** UnKnown can'"'"'t find bad.invalid: Non-existent domain\r\n'; exit 0
+fi
+printf 'Server:  UnKnown\r\nAddress:  192.168.1.1\r\n\r\nNon-authoritative answer:\r\nName:    %s\r\nAddresses:  93.184.216.34\r\n\r\n' "$host"
