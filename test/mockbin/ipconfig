@@ -1,2 +1,0 @@
-#!/bin/bash
-printf '\r\nWindows IP Configuration\r\n\r\nEthernet adapter Ethernet:\r\n\r\n   Connection-specific DNS Suffix  . : lan\r\n   IPv4 Address. . . . . . . . . . . : 192.168.1.20\r\n   Subnet Mask . . . . . . . . . . . : 255.255.255.0\r\n   Default Gateway . . . . . . . . . : 192.168.1.1\r\n'

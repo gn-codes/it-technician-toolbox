@@ -1,5 +1,0 @@
-#!/bin/bash
-if [[ "$*" == *advfirewall* ]]; then
-  printf 'The requested operation requires elevation (Run as administrator).\r\n'; exit 1
-fi
-printf 'Admin State    State          Type             Interface Name\r\n-------------------------------------------------------------------------\r\nEnabled        Connected      Dedicated        Ethernet\r\n'

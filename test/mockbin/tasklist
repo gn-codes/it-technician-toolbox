@@ -1,2 +1,0 @@
-#!/bin/bash
-printf '"System Idle Process","0","Services","0","8 K"\r\n"chrome.exe","4100","Console","1","812,344 K"\r\n"explorer.exe","2200","Console","1","150,000 K"\r\n"svchost.exe","900","Services","0","25,100 K"\r\n'

@@ -1,3 +1,0 @@
-#!/bin/bash
-[ -n "$MOCK_SLOW" ] && sleep 2
-printf '\r\nHost Name:                 TESTPC\r\nOS Name:                   Microsoft Windows 11 Pro\r\nOS Version:                10.0.22631 N/A Build 22631\r\n'
